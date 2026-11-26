@@ -77,6 +77,13 @@ const galleryData = {
         },
         {
             type: "image",
+            thumb: "fanart/thumb/armour_badger_thumb.jpg",
+            highRes: "fanart/armour_badger.jpg",
+            title: "Armour",
+            description: "Character property of Ghoulish Badger.\ntiktok: missbadgers"
+        },
+        {
+            type: "image",
             thumb: "fanart/thumb/homies_thumb.jpg",
             highRes: "fanart/homies.jpg",
             title: "Homies",
