@@ -31,6 +31,13 @@ const galleryData = {
         },
         {
             type: "image",
+            thumb: "fanart/thumb/ray_pain_thumb.jpg",
+            highRes: "fanart/ray_pain.jpg",
+            title: "Resting",
+            description: "Character property of Ray.\ndiscord: greymamour"
+        },
+        {
+            type: "image",
             thumb: "fanart/thumb/octopeachy_thumb.jpg",
             highRes: "fanart/octopeachy.jpg",
             featured: true,
