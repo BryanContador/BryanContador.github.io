@@ -896,12 +896,12 @@ footer p {
     }
 
     nav ul li {
-        margin: 0 8px;
+        margin: 0 5px;
     }
 
     nav ul li a {
-        font-size: 0.8rem;
-        padding: 5px 3px;
+        font-size: 0.72rem;
+        padding: 5px 2px;
         white-space: nowrap;
     }
 
@@ -2345,4 +2345,457 @@ body::after {
 
 .modal[data-carousel-mode="true"] .modal-info {
     display: none !important;
+}
+
+/* ==========================================================================
+   EXTERNAL PROJECT BUTTONS (drawings.html)
+   ========================================================================== */
+.external-projects-row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin-top: 10px;
+}
+
+.project-3d-btn {
+    padding: 8px 18px;
+    font-size: 0.95rem;
+}
+
+/* ==========================================================================
+   COMMISSIONS PAGE & QUEUE SIDE TAB
+   ========================================================================== */
+:root {
+    --comm-accent: #eb0e4d;
+    --comm-accent-text: #c00b3f;
+    --comm-surface: rgba(255, 255, 255, 0.55);
+}
+
+body.dark-mode {
+    --comm-accent-text: #ff4d7d;
+    --comm-surface: rgba(23, 23, 26, 0.72);
+}
+
+body.commissions-open {
+    --comm-accent: #39ff14;
+    --comm-accent-text: #189a00;
+}
+
+body.dark-mode.commissions-open {
+    --comm-accent-text: #39ff14;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+main.commissions-page {
+    justify-content: flex-start;
+    max-width: 920px;
+    width: 100%;
+    margin: 0 auto;
+    box-sizing: border-box;
+    padding: 35px 20px 60px;
+    gap: 24px;
+}
+
+/* Contact Info */
+.comm-contact {
+    text-align: center;
+}
+
+.comm-email {
+    font-family: "Special Gothic Expanded One", "Roboto Flex", sans-serif;
+    font-size: clamp(1rem, 4.5vw, 1.45rem);
+    margin: 0 0 8px 0;
+    color: var(--text-color);
+    overflow-wrap: anywhere;
+}
+
+.comm-email a {
+    color: var(--comm-accent-text);
+    text-underline-offset: 3px;
+}
+
+.comm-discord {
+    font-family: "Special Gothic Expanded One", "Roboto Flex", sans-serif;
+    font-size: clamp(0.95rem, 3.8vw, 1.15rem);
+    margin: 0;
+    color: var(--text-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.comm-discord-name {
+    color: var(--comm-accent-text);
+}
+
+.comm-copy-btn {
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    background: var(--comm-surface);
+    color: var(--text-color);
+    border: 1px solid var(--separator-color);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.comm-copy-btn:hover {
+    border-color: var(--comm-accent);
+}
+
+/* Commissions Status Banner */
+.comm-banner {
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px 22px;
+    border: 2px solid var(--comm-accent);
+    border-left-width: 10px;
+    border-radius: 10px;
+    background: var(--comm-surface);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.comm-banner-text h3 {
+    font-family: 'ND Logos', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--text-color);
+    line-height: 1.1;
+}
+
+.comm-banner-text p {
+    margin: 6px 0 0 0;
+    color: var(--text-color-light);
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 0.98rem;
+}
+
+.comm-open-msg,
+.comm-banner-actions,
+.comm-status.solid {
+    display: none;
+}
+
+body.commissions-open .comm-closed-msg,
+body.commissions-open .comm-status:not(.solid) {
+    display: none;
+}
+
+body.commissions-open .comm-open-msg {
+    display: block;
+}
+
+body.commissions-open .comm-banner-actions {
+    display: flex;
+    margin-top: 12px;
+}
+
+body.commissions-open .comm-status.solid {
+    display: inline-block;
+    background: var(--comm-accent);
+    border-color: var(--comm-accent);
+    color: #0d0d0f;
+}
+
+.comm-btn {
+    display: inline-block;
+    padding: 8px 18px;
+    background: var(--comm-accent);
+    color: #0d0d0f;
+    text-decoration: none;
+    font-family: "Roboto Flex", sans-serif;
+    font-weight: 700;
+    border-radius: 5px;
+    transition: filter 0.2s ease;
+}
+
+.comm-btn:hover {
+    filter: brightness(1.1);
+}
+
+.comm-status {
+    font-family: 'ND Logos', sans-serif;
+    font-style: italic;
+    font-size: 1rem;
+    padding: 4px 12px;
+    border: 1.5px solid var(--comm-accent-text);
+    color: var(--comm-accent-text);
+    white-space: nowrap;
+}
+
+/* Info & Prices Card (Always Visible) */
+.comm-info-card {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 30px;
+    background-color: var(--nav-bg);
+    -webkit-backdrop-filter: blur(10px);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(128, 128, 128, 0.2);
+    border-radius: 12px;
+    color: var(--text-color);
+    font-family: "Roboto Flex", sans-serif;
+    text-align: left;
+    line-height: 1.7;
+}
+
+.comm-lead {
+    font-size: 1.15rem;
+    margin: 0 0 20px 0;
+    color: var(--text-color);
+}
+
+.comm-tier-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+    margin-bottom: 10px;
+}
+
+.comm-tier {
+    padding: 16px 18px;
+    border-radius: 8px;
+    background: var(--comm-surface);
+    border: 1px solid var(--separator-color);
+}
+
+.comm-tier h3 {
+    margin-top: 0 !important;
+}
+
+.comm-info-card h3 {
+    font-family: "Special Gothic Expanded One", "Roboto Flex", sans-serif;
+    font-weight: 400;
+    font-size: 1.05rem;
+    color: var(--text-color);
+    margin: 22px 0 8px 0;
+}
+
+.comm-info-card p,
+.comm-info-card li {
+    color: var(--text-color-light);
+    margin: 0;
+}
+
+.comm-info-card ul,
+.comm-info-card ol {
+    padding-left: 22px;
+    margin: 8px 0 0 0;
+    display: grid;
+    gap: 6px;
+}
+
+.comm-info-card li::marker {
+    color: var(--comm-accent-text);
+    font-weight: bold;
+}
+
+/* Queue Side Tab */
+.queue {
+    --tab-w: 2.75rem;
+    position: fixed;
+    right: 0;
+    top: 50%;
+    z-index: 995;
+    display: none;
+    align-items: flex-start;
+    max-height: 80vh;
+    max-height: 80dvh;
+    transform: translate(calc(100% - var(--tab-w)), -50%);
+    transition: transform 0.28s ease;
+}
+
+.queue.ready {
+    display: flex;
+}
+
+.queue.is-open {
+    transform: translate(0, -50%);
+}
+
+.queue-tab {
+    width: var(--tab-w);
+    flex: none;
+    padding: 1.1rem 0;
+    background: var(--comm-accent);
+    color: #ffffff;
+    border: 0;
+    border-radius: 12px 0 0 12px;
+    cursor: pointer;
+    box-shadow: -3px 4px 14px rgba(0, 0, 0, 0.35);
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size: 0.95rem;
+    letter-spacing: 0.03em;
+}
+
+body.commissions-open .queue-tab {
+    color: #0d0d0f;
+}
+
+.queue-tab:hover {
+    filter: brightness(1.1);
+}
+
+.queue-panel {
+    position: relative;
+    width: min(340px, calc(100vw - var(--tab-w) - 1rem));
+    max-height: 80vh;
+    max-height: 80dvh;
+    overflow-y: auto;
+    padding: 1.25rem 1.25rem 1.5rem;
+    background: var(--modal-info-bg);
+    color: var(--text-color);
+    border: 2px solid var(--comm-accent);
+    border-right: 0;
+    box-shadow: -6px 6px 24px rgba(0, 0, 0, 0.4);
+    display: grid;
+    gap: 0.7rem;
+    align-content: start;
+    box-sizing: border-box;
+}
+
+.queue:not(.is-open) .queue-panel {
+    visibility: hidden;
+    transition: visibility 0s 0.28s;
+}
+
+.queue-close-btn {
+    position: absolute;
+    top: 0.65rem;
+    right: 0.65rem;
+    display: grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    padding: 0;
+    background: transparent;
+    color: var(--text-color);
+    border: 1.5px solid var(--separator-color);
+    cursor: pointer;
+}
+
+.queue-close-btn:hover {
+    border-color: var(--comm-accent);
+    color: var(--comm-accent-text);
+}
+
+.queue-panel h2 {
+    font-family: 'ND Logos', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 1.5rem;
+    line-height: 1.1;
+    margin: 0;
+    padding-right: 2.5rem;
+    color: var(--text-color);
+    opacity: 1;
+    animation: none;
+}
+
+.queue-note {
+    color: var(--comm-accent-text);
+    font-size: 0.9rem;
+    border-left: 3px solid var(--comm-accent);
+    padding-left: 0.6rem;
+    margin: 0;
+}
+
+body.commissions-open .queue-note {
+    display: none;
+}
+
+.queue-summary {
+    color: var(--text-color-light);
+    font-size: 0.95rem;
+    margin: 0;
+}
+
+.queue-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+}
+
+.queue-list li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem 0.6rem;
+    padding: 0.7rem 0;
+    border-top: 1px solid var(--separator-color);
+}
+
+.queue-status {
+    font-family: 'ND Logos', sans-serif;
+    font-style: italic;
+    font-size: 0.8rem;
+    padding: 0.1rem 0.55rem;
+    border: 1.5px solid var(--comm-accent-text);
+    color: var(--comm-accent-text);
+}
+
+.queue-status[data-status="in-progress"] {
+    background: var(--comm-accent);
+    border-color: var(--comm-accent);
+    color: #ffffff;
+}
+
+body.commissions-open .queue-status[data-status="in-progress"] {
+    color: #0d0d0f;
+}
+
+.queue-status[data-status="finished"] {
+    color: var(--text-color-light);
+    border-color: var(--separator-color);
+}
+
+.slot-detail {
+    flex-basis: 100%;
+    color: var(--text-color-light);
+    font-size: 0.92rem;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 768px) {
+    .queue {
+        --tab-w: 2.25rem;
+    }
+    .queue-tab {
+        font-size: 0.85rem;
+    }
+    main.commissions-page {
+        padding-right: 46px; /* Prevents the Queue tab from overlapping page text */
+    }
+    .comm-info-card {
+        padding: 20px;
+    }
 }

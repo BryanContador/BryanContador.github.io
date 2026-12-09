@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Commissions - Benjamin Counter (Bryan Contador) — Digital Artist Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="resources/logo_white.png">
+
+    <meta name="description" content="Benjamin Counter's commission info, pricing, terms, and live queue.">
+    <meta property="og:title" content="Benjamin Counter - Commissions">
+    <meta property="og:description" content="Commission info, pricing, terms, and live queue.">
+    <meta property="og:image" content="https://bryancontador.github.io/resources/logo_v3.png">
+    <meta property="og:url" content="https://bryancontador.github.io/commissions.html">
+    <meta name="twitter:card" content="summary_large_image">
+</head>
+<!-- Add class="commissions-open" to <body> to open commissions; remove it to close them. -->
+<body>
+    <nav>
+        <div class="nav-container">
+            <ul id="nav-menu">
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="fanart.html">TRIBUTES</a></li>
+                <li><a href="drawings.html">GALLERY</a></li>
+                <li><a href="commissions.html">COMMISSIONS</a></li>
+                <li><a href="about.html">ABOUT</a></li>
+            </ul>
+            <div id="nav-indicator"></div>
+        </div>
+    </nav>
+
+    <main class="commissions-page">
+        <h2>COMMISSIONS</h2>
+
+        <!-- Contact Block -->
+        <div class="comm-contact">
+            <p class="comm-email">E-mail: <a href="mailto:bryan.virtuales@gmail.com">bryan.virtuales@gmail.com</a></p>
+            <p class="comm-discord">
+                Discord: <span class="comm-discord-name">bryancontador</span>
+                <button class="comm-copy-btn" id="discord-copy" type="button" data-copy="bryancontador" aria-label="Copy Discord username">Copy</button>
+                <span class="sr-only" id="copy-status" role="status" aria-live="polite"></span>
+            </p>
+        </div>
+
+        <!-- Status Banner -->
+        <section class="comm-banner" aria-labelledby="comm-title">
+            <div class="comm-banner-text">
+                <h3 id="comm-title">Status</h3>
+                <p class="comm-closed-msg">Not available right now.</p>
+                <p class="comm-open-msg">Commissions are open! Send me an email or message on Discord to request one.</p>
+                <div class="comm-banner-actions">
+                    <a class="comm-btn" href="mailto:bryan.virtuales@gmail.com">Email me</a>
+                </div>
+            </div>
+            <span class="comm-status">Closed</span>
+            <span class="comm-status solid">Open</span>
+        </section>
+
+        <!-- Info & Prices (Shown Directly) -->
+        <section class="comm-info-card" aria-label="Commission Info and Prices">
+            <p class="comm-lead">I draw your character the way you imagine it, with full attention to detail.</p>
+
+            <div class="comm-tier-grid">
+                <div class="comm-tier">
+                    <h3>Full Illustration - $50</h3>
+                    <p>Full-body character, detailed shading and lighting, with a full background.</p>
+                </div>
+                <div class="comm-tier">
+                    <h3>Character Focus - $40</h3>
+                    <p>Full-body character, detailed shading and lighting, with a solid color or simple pattern background.</p>
+                </div>
+            </div>
+
+            <h3>The price can be lower</h3>
+            <p>Tell me what you need and I will confirm your exact price before I start:</p>
+            <ul>
+                <li>Half-body instead of full-body</li>
+                <li>Bust shot instead of full-body</li>
+                <li>Cell-shading instead of detailed shading and lighting</li>
+                <li>No shading</li>
+            </ul>
+
+            <h3>What you receive</h3>
+            <ul>
+                <li>The finished artwork in high resolution</li>
+                <li>The original .kra file (I work in Krita)</li>
+                <li>The rights to use the finished piece, with credit to me when you share it</li>
+                <li>I may share the finished piece on my social media and website, unless you tell me otherwise before I start</li>
+            </ul>
+
+            <h3>Payment</h3>
+            <p>Payment is via PayPal only. I will send you the PayPal details privately once the sketch is approved.</p>
+
+            <h3>How it works</h3>
+            <ol>
+                <li>Send me your character reference, the pose or idea you have in mind, and the style you want, by e-mail or on Discord.</li>
+                <li>I will create the sketch first and share it with you.</li>
+                <li>Once you approve the sketch, I will continue after receiving 50% of the total price.</li>
+                <li>I will share progress updates as I work. The remaining 50% is due before I deliver the final files.</li>
+                <li>Estimated delivery time is 1 to 2 weeks after I receive the 50% payment and the sketch is approved.</li>
+            </ol>
+
+            <h3>Revisions</h3>
+            <p>You have 3 revision opportunities during the sketching and colouring phases, and 2 more during the final phases. Additional changes may cost extra, depending on their complexity and how much is changed.</p>
+        </section>
+    </main>
+
+    <!-- QUEUE SIDE TAB (slots are edited in queue.js) -->
+    <div class="queue" id="queue">
+        <button class="queue-tab" id="queue-tab" type="button" aria-expanded="false" aria-controls="queue-panel"><span>QUEUE</span></button>
+        <aside class="queue-panel" id="queue-panel" aria-labelledby="queue-title" inert>
+            <button class="queue-close-btn" id="queue-close" type="button" aria-label="Close queue">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>
+            </button>
+            <h2 id="queue-title">Commission Queue</h2>
+            <p class="queue-note">Commissions are currently closed. Slots can't be requested right now.</p>
+            <p class="queue-summary" id="queue-summary"></p>
+            <ol class="queue-list" id="queue-list"></ol>
+        </aside>
+    </div>
+
+    <footer>
+        <p class="copyright-text">
+            &copy; <span id="year"></span> Benjamin Counter. All Rights Reserved.<br>
+            Protected under the laws of Mexico and international copyright treaties.
+        </p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+    <script src="queue.js"></script>
+    <button id="theme-switcher" aria-label="Cambiar tema"></button>
+</body>
+</html>
