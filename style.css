@@ -2650,10 +2650,17 @@ body.commissions-open .comm-status.solid {
     cursor: pointer;
     box-shadow: -3px 4px 14px rgba(0, 0, 0, 0.35);
     writing-mode: vertical-rl;
-    transform: rotate(180deg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
     font-family: "Special Gothic Expanded One", sans-serif;
     font-size: 0.95rem;
     letter-spacing: 0.03em;
+}
+
+.queue-tab span {
+    display: inline-block;
+    transform: rotate(180deg);
 }
 
 body.commissions-open .queue-tab {
