@@ -15,13 +15,14 @@
    To add a slot, add a line. To free one, replace it with { status: "open" }.
    ========================================================== */
 const COMMISSION_QUEUE = [
-  { status: "sketching", client:"Asterbuds", type:"Half Body" },
+  { status: "started", client:"Asterbuds", type:"Half Body" },
   { status: "open" },
   { status: "open" },
 ];
 
 const STATUS_LABELS = {
   "open": "Open",
+  "started": "Started",
   "sketching": "Sketching",
   "in-progress": "In Progress",
   "finished": "Finished",
