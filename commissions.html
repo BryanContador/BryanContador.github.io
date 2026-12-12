@@ -61,8 +61,15 @@
             <span class="comm-status solid">Open</span>
         </section>
 
-        <!-- Info & Prices (Shown Directly) -->
-        <section class="comm-info-card" aria-label="Commission Info and Prices">
+        <!-- Commission Info Tabs -->
+        <div class="comm-tabs" id="comm-tabs" role="tablist" aria-label="Commission details">
+            <button class="comm-tab-btn is-active" id="tab-general" type="button" role="tab" aria-selected="true" aria-controls="panel-general" tabindex="0">GENERAL INFO</button>
+            <button class="comm-tab-btn" id="tab-dos-donts" type="button" role="tab" aria-selected="false" aria-controls="panel-dos-donts" tabindex="-1">DO'S AND DON'TS</button>
+            <button class="comm-tab-btn" id="tab-process" type="button" role="tab" aria-selected="false" aria-controls="panel-process" tabindex="-1">PROCESS</button>
+        </div>
+
+        <!-- Panel 1: General Info & Prices (Default Visible) -->
+        <section class="comm-info-card" id="panel-general" role="tabpanel" aria-labelledby="tab-general" tabindex="0">
             <p class="comm-lead">I draw your character the way you imagine it, with full attention to detail.</p>
 
             <div class="comm-tier-grid">
@@ -115,6 +122,66 @@
 
             <h3>Revisions</h3>
             <p>You have 3 revision opportunities during the sketching and colouring phases, and 2 more during the final phases. Additional changes may cost extra, depending on their complexity and how much is changed.</p>
+        </section>
+
+        <!-- Panel 2: Do's and Don'ts -->
+        <section class="comm-info-card" id="panel-dos-donts" role="tabpanel" aria-labelledby="tab-dos-donts" tabindex="0" hidden>
+            <p class="comm-lead">Do's and Don'ts</p>
+
+            <div class="comm-tier-grid">
+                <div class="comm-tier">
+                    <h3>Do's</h3>
+                    <p>I am available to draw most things, including:</p>
+                    <ul>
+                        <li>Humanoid / furry</li>
+                        <li>Original characters and fanart</li>
+                        <li>Fictional violence, with adult characters only</li>
+                        <li>Explicit gore, with adult characters only</li>
+                        <li>Suggestive / lewd themes, with adult characters only</li>
+                        <li>Themes involving heavy drug use, tobacco use, or alcohol use, with adult characters only</li>
+                        <li>Mecha, on a case-by-case basis. I may refuse if it is too complex.</li>
+                    </ul>
+                </div>
+
+                <div class="comm-tier">
+                    <h3>Don'ts</h3>
+                    <p>I will refuse to draw:</p>
+                    <ul>
+                        <li>Any explicit sexual content. This includes depiction of genitalia.</li>
+                        <li>Minor characters in inappropriate scenarios, under any reason or circumstance. I can draw minor characters in appropriate contexts, but never in suggestive, lewd, sexual, or otherwise inappropriate scenarios. This includes both original characters and fanart.</li>
+                        <li>Violence against any group, minority or otherwise.</li>
+                        <li>Real-world violence, including wars and history-related violence.</li>
+                        <li>Hate symbols. The only exception is completely fictional symbols that are not related to real events, for example, the Galactic Empire logo, the Decepticons logo, etc.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Panel 3: Process -->
+        <section class="comm-info-card" id="panel-process" role="tabpanel" aria-labelledby="tab-process" tabindex="0" hidden>
+            <p class="comm-lead">My Process</p>
+
+            <h3>1. Sketch</h3>
+            <p>I start with a sketch based on a pose or reference you provide, or you can leave it to my decision. The sketch can take 2 to 5 days, normally 2 to 3 days.</p>
+
+            <h3>2. Background</h3>
+            <p>Once the sketch is approved and 50% of the total price has been paid, if you chose a detailed background, I will start working on it, leaving the character as a solid tone. The background will receive colour, shading, and spatial lighting.</p>
+            <p>If you did not choose a detailed background, this step is skipped and I will go straight to colouring the character.</p>
+
+            <h3>3. Character Colour</h3>
+            <p>Once the background is approved, if applicable, I will start colouring the character.</p>
+
+            <h3>4. Lighting and Shading</h3>
+            <p>Then I will add lighting and shading, according to the style you chose.</p>
+
+            <h3>Revisions</h3>
+            <p>You have 3 revision opportunities during the sketching and colouring phases, and 2 more during the final phases. Additional changes may cost extra, depending on their complexity and how much is changed.</p>
+
+            <h3>Delivery Time</h3>
+            <p>After the sketch is approved and the 50% payment is received, delivery will take 1 to 2 weeks. It may take up to 3 weeks if a personal unforeseen event comes up, but it generally stays within 1 to 2 weeks.</p>
+
+            <h3>5. Final Delivery</h3>
+            <p>Before delivering the finished work and final files, I will let you know that the commission is ready. At that point, the remaining payment is expected. Once it is provided, I will deliver the files.</p>
         </section>
     </main>
 

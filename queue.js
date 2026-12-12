@@ -138,7 +138,57 @@ const STATUS_LABELS = {
     });
   }
 
+  /* ---------- Commission info tabs ---------- */
+  function setupCommissionTabs() {
+    const tablist = $("comm-tabs");
+    if (!tablist) return;
+
+    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
+    const panels = tabs
+      .map((tab) => $(tab.getAttribute("aria-controls")))
+      .filter(Boolean);
+
+    if (tabs.length === 0 || panels.length === 0) return;
+
+    function activateTab(targetTab, shouldFocus) {
+      const targetPanelId = targetTab.getAttribute("aria-controls");
+
+      tabs.forEach((tab) => {
+        const isSelected = tab === targetTab;
+        tab.classList.toggle("is-active", isSelected);
+        tab.setAttribute("aria-selected", String(isSelected));
+        tab.setAttribute("tabindex", isSelected ? "0" : "-1");
+      });
+
+      panels.forEach((panel) => {
+        panel.hidden = panel.id !== targetPanelId;
+      });
+
+      if (shouldFocus) {
+        targetTab.focus();
+      }
+    }
+
+    tabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => activateTab(tab, false));
+
+      tab.addEventListener("keydown", (e) => {
+        let nextIndex = null;
+        if (e.key === "ArrowRight") nextIndex = (index + 1) % tabs.length;
+        else if (e.key === "ArrowLeft") nextIndex = (index - 1 + tabs.length) % tabs.length;
+        else if (e.key === "Home") nextIndex = 0;
+        else if (e.key === "End") nextIndex = tabs.length - 1;
+
+        if (nextIndex !== null) {
+          e.preventDefault();
+          activateTab(tabs[nextIndex], true);
+        }
+      });
+    });
+  }
+
   renderQueue();
   setupQueuePanel();
   setupCopy();
+  setupCommissionTabs();
 })();
